@@ -1,6 +1,6 @@
 body{
     font-family:arial, sans-serif;
-    background-color:deeppink;
+    background-color:rgb(246, 241, 243);
     margin:50px; 
 }
 h1 {
@@ -11,12 +11,12 @@ h2 {
 }
 p {
     font: size 18px;
-    color:deeppink
+    color:brown
 }
 .hiligt {
     background-color:aqua
     padding 30px;
 }
 img {
-    border-color:hotpink
+    border-color:rgb(83, 48, 238)
 }

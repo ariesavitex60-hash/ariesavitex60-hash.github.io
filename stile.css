@@ -1,0 +1,22 @@
+body{
+    font-family:arial, sans-serif;
+    background-color:deeppink;
+    margin:50px; 
+}
+h1 {
+    color:aqua;
+}
+h2 {
+    color:cornflowerblue
+}
+p {
+    font: size 18px;
+    color:deeppink
+}
+.hiligt {
+    background-color:aqua
+    padding 30px;
+}
+img {
+    border-color:hotpink
+}

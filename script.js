@@ -1,4 +1,4 @@
-const button = document.getEelementById("helloButten");
+const button = document.getElementById("helloButten");
 const intro = document.getElementById("introduction");
 
 const sayThanks = function() {
